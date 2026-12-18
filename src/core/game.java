@@ -8,7 +8,7 @@ import service.*;
 import ui.*;
 
 import java.util.Scanner;
-
+//ceshi
 public class game {
     //初始化所有ui
     AnalysisView analysisView = new AnalysisView();
